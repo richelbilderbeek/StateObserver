@@ -317,15 +317,15 @@ void ribi::QtStateObserverMainDialog::Run() noexcept
       outputs_miso.push_back(output_miso);
     }
   }
-  //Clear all plots
+  //Clear all plots, without passing null pointers
   #if (QWT_VERSION >= 0x060000)
-  m_curve_outputs_alpha->setData(new QwtPointArrayData(0,0,0));
-  m_curve_outputs_alpha_beta->setData(new QwtPointArrayData(0,0,0));
-  m_curve_outputs_alpha_beta_gamma->setData(new QwtPointArrayData(0,0,0));
-  m_curve_outputs_lsq->setData(new QwtPointArrayData(0,0,0));
-  m_curve_outputs_slsq->setData(new QwtPointArrayData(0,0,0));
-  m_curve_outputs_ma->setData(new QwtPointArrayData(0,0,0));
-  m_curve_outputs_miso->setData(new QwtPointArrayData(0,0,0));
+  m_curve_outputs_alpha->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
+  m_curve_outputs_alpha_beta->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
+  m_curve_outputs_alpha_beta_gamma->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
+  m_curve_outputs_lsq->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
+  m_curve_outputs_slsq->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
+  m_curve_outputs_ma->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
+  m_curve_outputs_miso->setData(new QwtPointArrayData(QVector<double>(),QVector<double>()));
   #else
   m_curve_outputs_alpha->setData(0,0,0);
   m_curve_outputs_alpha_beta->setData(0,0,0);
