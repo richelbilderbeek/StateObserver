@@ -5,3 +5,8 @@ Richèl
 StateObserver
 codecov
 io
+CI
+GoatCounter
+Zensical
+ID
+GPL
